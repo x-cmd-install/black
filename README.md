@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,227 · **Forks**: 3,160 · **Open issues**: 2,850 · **Contributors**: 629
+- **Stars**: 42,237 · **Forks**: 3,163 · **Open issues**: 2,851 · **Contributors**: 629
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2110 · **Open PRs**: 78 · **Closed issues**: 2642 · **Open issues**: 208 · **Commits**: 2530
+- **Releases**: 57 · **Merged PRs**: 2110 · **Open PRs**: 83 · **Closed issues**: 2642 · **Open issues**: 209 · **Commits**: 2530
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 46 | 54 | 5 | 7 | 60 |
-| last60d | 2026-09-30 | 2 | 160 | 69 | 17 | 9 | 183 |
-| 90d | 2026-08-31 | 2 | 203 | 73 | 26 | 9 | 216 |
-| last180d | 2026-06-02 | 2 | 297 | 77 | 48 | 11 | 301 |
-| 360d | 2025-12-04 | 9 | 440 | 78 | 81 | 11 | 436 |
-| last720d | 2024-12-09 | 12 | 596 | 78 | 183 | 16 | 596 |
+| 30d | 2026-10-31 | 0 | 45 | 59 | 5 | 8 | 41 |
+| last60d | 2026-10-01 | 2 | 157 | 74 | 16 | 10 | 149 |
+| 90d | 2026-09-01 | 2 | 201 | 77 | 24 | 10 | 209 |
+| last180d | 2026-06-03 | 2 | 295 | 82 | 47 | 12 | 293 |
+| 360d | 2025-12-05 | 9 | 438 | 83 | 81 | 12 | 429 |
+| last720d | 2024-12-10 | 12 | 596 | 83 | 182 | 17 | 595 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:30:53Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:40:21Z._
