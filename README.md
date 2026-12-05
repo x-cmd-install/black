@@ -14,11 +14,11 @@ x install black
 
 ## Code insight
 
-Total: **132,568** lines of code across **475** files in the top 5 languages.
+Total: **132,656** lines of code across **476** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 131,561 | 5,324 | 9,701 | 456 |
+| Python | 131,649 | 5,333 | 9,708 | 457 |
 | VimScript | 370 | 8 | 20 | 2 |
 | Toml | 241 | 35 | 36 | 15 |
 | Json | 184 | 0 | 0 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,260 · **Forks**: 3,159 · **Open issues**: 2,853 · **Contributors**: 647
+- **Stars**: 42,261 · **Forks**: 3,163 · **Open issues**: 2,853 · **Contributors**: 649
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2134 · **Open PRs**: 55 · **Closed issues**: 2651 · **Open issues**: 202 · **Commits**: 2556
+- **Releases**: 57 · **Merged PRs**: 2138 · **Open PRs**: 57 · **Closed issues**: 2653 · **Open issues**: 200 · **Commits**: 2558
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 58 | 28 | 11 | 2 | 66 |
-| last60d | 2026-10-05 | 1 | 167 | 46 | 18 | 5 | 174 |
-| 90d | 2026-09-05 | 2 | 222 | 49 | 29 | 6 | 234 |
-| last180d | 2026-06-07 | 2 | 317 | 54 | 53 | 8 | 318 |
-| 360d | 2025-12-09 | 7 | 455 | 55 | 87 | 8 | 454 |
-| last720d | 2024-12-14 | 12 | 619 | 55 | 189 | 12 | 620 |
+| 30d | 2026-11-05 | 0 | 59 | 31 | 10 | 2 | 68 |
+| last60d | 2026-10-06 | 1 | 170 | 48 | 18 | 5 | 176 |
+| 90d | 2026-09-06 | 2 | 225 | 51 | 28 | 6 | 236 |
+| last180d | 2026-06-08 | 2 | 320 | 56 | 53 | 8 | 320 |
+| 360d | 2025-12-10 | 7 | 458 | 57 | 87 | 8 | 456 |
+| last720d | 2024-12-15 | 12 | 623 | 57 | 189 | 12 | 622 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:53:26Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:54:57Z._
