@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11284504,
       "digest": "sha256:492257bbc11cc1e74fde3ba9c8f4c92334e91de89d314c498d307e1ccb0bbc8f",
-      "download_count": 299,
+      "download_count": 442,
       "created_at": "2026-12-06T03:34:15Z",
       "updated_at": "2026-12-06T03:34:15Z",
       "browser_download_url": "https://github.com/psf/black/releases/download/26.12.0/black_linux"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10339080,
       "digest": "sha256:e85862371d45c0db56717932d0e93a1084b6bc156a1c29a28e620a212d71ee75",
-      "download_count": 28,
+      "download_count": 30,
       "created_at": "2026-12-06T03:34:38Z",
       "updated_at": "2026-12-06T03:34:39Z",
       "browser_download_url": "https://github.com/psf/black/releases/download/26.12.0/black_linux-arm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11805984,
       "digest": "sha256:4f7f6ef21fe010aa4077a3a8909c88add22368d22f04fe246828c3f67458bf4d",
-      "download_count": 62,
+      "download_count": 73,
       "created_at": "2026-12-06T03:34:38Z",
       "updated_at": "2026-12-06T03:34:39Z",
       "browser_download_url": "https://github.com/psf/black/releases/download/26.12.0/black_macos"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 12133037,
       "digest": "sha256:9dad7db10f52a2f166cbdb5a4b2d65b4a2b20838f051002033a0f3c329fc000c",
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2026-12-06T03:34:59Z",
       "updated_at": "2026-12-06T03:34:59Z",
       "browser_download_url": "https://github.com/psf/black/releases/download/26.12.0/black_windows-arm.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12420139,
       "digest": "sha256:c5ca4cfa88e75b2c94f6d795f4136fdea14e9044e41190695f283436c55fac88",
-      "download_count": 30,
+      "download_count": 39,
       "created_at": "2026-12-06T03:34:34Z",
       "updated_at": "2026-12-06T03:34:35Z",
       "browser_download_url": "https://github.com/psf/black/releases/download/26.12.0/black_windows.exe"
