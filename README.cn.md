@@ -14,11 +14,11 @@ x install black
 
 ## 代码洞察
 
-合计: **133,093** 行代码（覆盖前 5 种语言、共 **478** 个文件）。
+合计: **133,213** 行代码（覆盖前 5 种语言、共 **479** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 132,120 | 5,361 | 9,811 | 459 |
+| Python | 132,240 | 5,377 | 9,829 | 460 |
 | VimScript | 370 | 8 | 20 | 2 |
 | Toml | 241 | 35 | 36 | 15 |
 | Json | 150 | 0 | 0 | 1 |
@@ -43,27 +43,27 @@ x install black
 ## 发布
 
 - **最新版本**: `26.12.0` (2026-12-06)
-- **最近提交**: 2026-12-07
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 42,267 · **Fork**: 3,130 · **开放 issue**: 2,856 · **贡献者**: 654
+- **Star**: 42,271 · **Fork**: 3,135 · **开放 issue**: 2,857 · **贡献者**: 655
 
 ## 累计统计
 
-- **发布数**: 58 · **已合并 PR**: 2150 · **开放 PR**: 69 · **已关闭 issue**: 2657 · **开放 issue**: 199 · **提交数**: 2569
+- **发布数**: 58 · **已合并 PR**: 2153 · **开放 PR**: 73 · **已关闭 issue**: 2658 · **开放 issue**: 199 · **提交数**: 2572
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 59 | 46 | 12 | 3 | 68 |
-| last60d | 2026-10-10 | 2 | 164 | 59 | 18 | 6 | 172 |
-| 90d | 2026-09-10 | 3 | 235 | 64 | 30 | 7 | 247 |
-| last180d | 2026-06-12 | 3 | 328 | 68 | 54 | 9 | 325 |
-| 360d | 2025-12-14 | 8 | 466 | 69 | 88 | 9 | 463 |
-| last720d | 2024-12-19 | 13 | 635 | 69 | 190 | 13 | 633 |
+| 30d | 2026-11-10 | 1 | 57 | 50 | 13 | 3 | 71 |
+| last60d | 2026-10-11 | 1 | 164 | 63 | 19 | 6 | 175 |
+| 90d | 2026-09-11 | 3 | 236 | 68 | 31 | 7 | 250 |
+| last180d | 2026-06-13 | 3 | 329 | 72 | 55 | 9 | 328 |
+| 360d | 2025-12-15 | 8 | 469 | 73 | 89 | 9 | 466 |
+| last720d | 2024-12-20 | 13 | 638 | 73 | 191 | 13 | 636 |
 
 ## Release 资产
 
@@ -75,25 +75,6 @@ x install black
 | [black_windows-arm.exe](https://github.com/psf/black/releases/download/26.12.0/black_windows-arm.exe) | 11.6 MiB | `native/win/x64` |
 | [black_windows.exe](https://github.com/psf/black/releases/download/26.12.0/black_windows.exe) | 11.8 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/black) 上共有 **167** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**144** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `26.10.1` | ⚠️ outdated |
-| Debian 14 | `26.10.1` | ⚠️ outdated |
-| Debian 13 | `25.1.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `26.3.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `24.2.0` | ⚠️ outdated |
-| Arch | `26.12.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `26.5.1` | ⚠️ outdated |
-| Nix unstable | `26.5.1` | ⚠️ outdated |
-| Void | `26.5.1` | ⚠️ outdated |
-| Alpine edge | `26.10.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `26.10.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 black 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `black` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +84,4 @@ black 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:14:46Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:43:27Z._
