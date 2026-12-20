@@ -1,0 +1,163 @@
+about:
+  description: "The uncompromising Python code formatter"
+  license: MIT
+  homepage: https://black.readthedocs.io/en/stable/
+  head: c518f0f
+  archived: false
+  latestVersion: "26.12.0"
+  latestRelease: "26.12.0"
+  latestPrerelease: "26.1a1"
+  collectedAt: 2026-12-20T04:55:48Z
+timeline:
+  created: 2018-03-14
+  lastCommit: 2026-12-20
+  lastVersion: 2026-12-06
+  lastRelease: 2026-12-06
+  lastPrerelease: 2025-12-08
+popularity:
+  star: 42342
+  watcher: 221
+  fork: 3159
+  release: 58
+  contributor: 671
+  pullRequest: 2852
+  issue: 2859
+language:
+  Python: 5830599
+  Vim Script: 11844
+  Jupyter Notebook: 2848
+  Dockerfile: 699
+totalBytes: 5845990
+recent:
+  last30d:
+    since: 2026-11-20
+    release: 1
+    mergedPR: 69
+    openPR: 62
+    closedIssue: 9
+    openIssue: 3
+    commit: 65
+  last60d:
+    since: 2026-10-21
+    release: 1
+    mergedPR: 157
+    openPR: 76
+    closedIssue: 15
+    openIssue: 6
+    commit: 130
+  last90d:
+    since: 2026-09-21
+    release: 3
+    mergedPR: 248
+    openPR: 90
+    closedIssue: 30
+    openIssue: 8
+    commit: 248
+  last180d:
+    since: 2026-06-23
+    release: 3
+    mergedPR: 344
+    openPR: 94
+    closedIssue: 54
+    openIssue: 10
+    commit: 339
+  last360d:
+    since: 2025-12-25
+    release: 8
+    mergedPR: 491
+    openPR: 95
+    closedIssue: 90
+    openIssue: 10
+    commit: 489
+  last720d:
+    since: 2024-12-30
+    release: 13
+    mergedPR: 657
+    openPR: 95
+    closedIssue: 190
+    openIssue: 14
+    commit: 653
+total:
+  release: 58
+  mergedPR: 2177
+  openPR: 95
+  closedIssue: 2660
+  openIssue: 199
+  commit: 2594
+---
+path: /home/runner/.x-repo/github.com/psf/black
+collectedAt: 2026-12-20T04:55:50Z
+loc:
+  Python:
+    code: 132751
+    comments: 5423
+    blanks: 9887
+    files: 465
+  VimScript:
+    code: 370
+    comments: 8
+    blanks: 20
+    files: 2
+  Toml:
+    code: 241
+    comments: 35
+    blanks: 36
+    files: 15
+  Json:
+    code: 150
+    comments: 0
+    blanks: 0
+    files: 1
+  Yaml:
+    code: 91
+    comments: 5
+    blanks: 5
+    files: 1
+  Ini:
+    code: 58
+    comments: 3
+    blanks: 5
+    files: 1
+  Batch:
+    code: 27
+    comments: 1
+    blanks: 8
+    files: 1
+  Dockerfile:
+    code: 18
+    comments: 2
+    blanks: 8
+    files: 1
+  Makefile:
+    code: 10
+    comments: 6
+    blanks: 4
+    files: 1
+  Jupyter:
+    code: 6
+    comments: 1
+    blanks: 3
+    files: 6
+  Svg:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 5478
+    blanks: 2105
+    files: 33
+  Text:
+    code: 0
+    comments: 254
+    blanks: 43
+    files: 2
+total:
+  code: 134311
+  comments: 11291
+  blanks: 12194
+  files: 531
+---
+
+---
