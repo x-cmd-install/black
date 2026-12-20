@@ -14,25 +14,15 @@ x install black
 
 ## Code insight
 
-Total: **133,213** lines of code across **479** files in the top 5 languages.
+Total: **133,724** lines of code across **484** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 132,240 | 5,377 | 9,829 | 460 |
+| Python | 132,751 | 5,423 | 9,887 | 465 |
 | VimScript | 370 | 8 | 20 | 2 |
 | Toml | 241 | 35 | 36 | 15 |
 | Json | 150 | 0 | 0 | 1 |
 | Yaml | 91 | 5 | 5 | 1 |
-
-## OpenSSF Scorecard
-
-Overall score: **7.9 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,27 +33,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.12.0` (2026-12-06)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-20
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 42,325 · **Forks**: 3,159 · **Open issues**: 2,859 · **Contributors**: 656
+- **Stars**: 42,342 · **Forks**: 3,159 · **Open issues**: 2,859 · **Contributors**: 671
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2155 · **Open PRs**: 117 · **Closed issues**: 2658 · **Open issues**: 201 · **Commits**: 2572
+- **Releases**: 58 · **Merged PRs**: 2177 · **Open PRs**: 95 · **Closed issues**: 2660 · **Open issues**: 199 · **Commits**: 2594
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 47 | 86 | 8 | 4 | 50 |
-| last60d | 2026-10-20 | 1 | 139 | 99 | 14 | 7 | 165 |
-| 90d | 2026-09-20 | 3 | 227 | 112 | 29 | 9 | 249 |
-| last180d | 2026-06-22 | 3 | 322 | 116 | 53 | 11 | 327 |
-| 360d | 2025-12-24 | 8 | 470 | 117 | 89 | 11 | 467 |
-| last720d | 2024-12-29 | 13 | 635 | 117 | 189 | 15 | 631 |
+| 30d | 2026-11-20 | 1 | 69 | 62 | 9 | 3 | 65 |
+| last60d | 2026-10-21 | 1 | 157 | 76 | 15 | 6 | 130 |
+| 90d | 2026-09-21 | 3 | 248 | 90 | 30 | 8 | 248 |
+| last180d | 2026-06-23 | 3 | 344 | 94 | 54 | 10 | 339 |
+| 360d | 2025-12-25 | 8 | 491 | 95 | 90 | 10 | 489 |
+| last720d | 2024-12-30 | 13 | 657 | 95 | 190 | 14 | 653 |
 
 ## Release assets
 
@@ -84,4 +74,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:12:38Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:56:10Z._
