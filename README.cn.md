@@ -24,6 +24,16 @@ x install black
 | Json | 150 | 0 | 0 | 1 |
 | Yaml | 91 | 5 | 5 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **7.9 / 10**
+
+评分最低的几项:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/psf/black>
@@ -38,22 +48,22 @@ x install black
 
 ## 流行度
 
-- **Star**: 42,342 · **Fork**: 3,159 · **开放 issue**: 2,859 · **贡献者**: 671
+- **Star**: 42,336 · **Fork**: 3,167 · **开放 issue**: 2,860 · **贡献者**: 671
 
 ## 累计统计
 
-- **发布数**: 58 · **已合并 PR**: 2177 · **开放 PR**: 95 · **已关闭 issue**: 2660 · **开放 issue**: 199 · **提交数**: 2594
+- **发布数**: 58 · **已合并 PR**: 2177 · **开放 PR**: 106 · **已关闭 issue**: 2660 · **开放 issue**: 200 · **提交数**: 2594
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 69 | 62 | 9 | 3 | 65 |
-| last60d | 2026-10-21 | 1 | 157 | 76 | 15 | 6 | 130 |
-| 90d | 2026-09-21 | 3 | 248 | 90 | 30 | 8 | 248 |
-| last180d | 2026-06-23 | 3 | 344 | 94 | 54 | 10 | 339 |
-| 360d | 2025-12-25 | 8 | 491 | 95 | 90 | 10 | 489 |
-| last720d | 2024-12-30 | 13 | 657 | 95 | 190 | 14 | 653 |
+| 30d | 2026-11-21 | 1 | 64 | 72 | 8 | 4 | 65 |
+| last60d | 2026-10-22 | 1 | 150 | 86 | 15 | 7 | 130 |
+| 90d | 2026-09-22 | 3 | 245 | 101 | 29 | 9 | 248 |
+| last180d | 2026-06-24 | 3 | 342 | 105 | 54 | 11 | 339 |
+| 360d | 2025-12-26 | 8 | 487 | 106 | 90 | 11 | 489 |
+| last720d | 2024-12-31 | 13 | 657 | 106 | 190 | 15 | 652 |
 
 ## Release 资产
 
@@ -65,6 +75,25 @@ x install black
 | [black_windows-arm.exe](https://github.com/psf/black/releases/download/26.12.0/black_windows-arm.exe) | 11.6 MiB | `native/win/x64` |
 | [black_windows.exe](https://github.com/psf/black/releases/download/26.12.0/black_windows.exe) | 11.8 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/black) 上共有 **167** 个发行版报告此项目。**24** 个 ✅ 已是最新上游版本，**135** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `26.10.1` | ⚠️ outdated |
+| Debian 14 | `26.10.1` | ⚠️ outdated |
+| Debian 13 | `25.1.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `26.3.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `24.2.0` | ⚠️ outdated |
+| Arch | `26.12.0` | ✅ latest |
+| Homebrew | `26.12.0` | ✅ latest |
+| Fedora rawhide | `26.5.1` | ⚠️ outdated |
+| Nix unstable | `26.5.1` | ⚠️ outdated |
+| Void | `26.12.0` | ✅ latest |
+| Alpine edge | `26.10.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `26.10.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 black 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `black` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -74,4 +103,4 @@ black 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:56:10Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:31:40Z._
