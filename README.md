@@ -14,11 +14,11 @@ x install black
 
 ## Code insight
 
-Total: **133,724** lines of code across **484** files in the top 5 languages.
+Total: **134,024** lines of code across **485** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 132,751 | 5,423 | 9,887 | 465 |
+| Python | 133,032 | 5,461 | 9,924 | 466 |
 | VimScript | 370 | 8 | 20 | 2 |
 | Toml | 241 | 35 | 36 | 15 |
 | Json | 150 | 0 | 0 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.12.0` (2026-12-06)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 42,336 · **Forks**: 3,167 · **Open issues**: 2,860 · **Contributors**: 671
+- **Stars**: 42,341 · **Forks**: 3,106 · **Open issues**: 2,860 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2177 · **Open PRs**: 106 · **Closed issues**: 2660 · **Open issues**: 200 · **Commits**: 2594
+- **Releases**: 58 · **Merged PRs**: 2192 · **Open PRs**: 99 · **Closed issues**: 2662 · **Open issues**: 198 · **Commits**: 2608
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 64 | 72 | 8 | 4 | 65 |
-| last60d | 2026-10-22 | 1 | 150 | 86 | 15 | 7 | 130 |
-| 90d | 2026-09-22 | 3 | 245 | 101 | 29 | 9 | 248 |
-| last180d | 2026-06-24 | 3 | 342 | 105 | 54 | 11 | 339 |
-| 360d | 2025-12-26 | 8 | 487 | 106 | 90 | 11 | 489 |
-| last720d | 2024-12-31 | 13 | 657 | 106 | 190 | 15 | 652 |
+| 30d | 2026-11-22 | 1 | 76 | 64 | 8 | 4 | 79 |
+| last60d | 2026-10-23 | 1 | 159 | 79 | 15 | 7 | 144 |
+| 90d | 2026-09-23 | 3 | 257 | 94 | 29 | 9 | 262 |
+| last180d | 2026-06-25 | 3 | 356 | 98 | 54 | 11 | 353 |
+| 360d | 2025-12-27 | 8 | 502 | 99 | 89 | 11 | 503 |
+| last720d | 2025-01-01 | 13 | 672 | 99 | 190 | 15 | 666 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:31:39Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:50:35Z._
