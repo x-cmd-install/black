@@ -14,14 +14,14 @@ x install black
 
 ## Code insight
 
-Total: **134,024** lines of code across **485** files in the top 5 languages.
+Total: **134,815** lines of code across **490** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 133,032 | 5,461 | 9,924 | 466 |
+| Python | 133,813 | 5,533 | 10,082 | 471 |
 | VimScript | 370 | 8 | 20 | 2 |
 | Toml | 241 | 35 | 36 | 15 |
-| Json | 150 | 0 | 0 | 1 |
+| Json | 160 | 0 | 0 | 1 |
 | Yaml | 91 | 5 | 5 | 1 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.12.0` (2026-12-06)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 42,341 · **Forks**: 3,106 · **Open issues**: 2,860 · **Contributors**: 682
+- **Stars**: 42,347 · **Forks**: 3,112 · **Open issues**: 2,862 · **Contributors**: 691
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2192 · **Open PRs**: 99 · **Closed issues**: 2662 · **Open issues**: 198 · **Commits**: 2608
+- **Releases**: 58 · **Merged PRs**: 2206 · **Open PRs**: 86 · **Closed issues**: 2667 · **Open issues**: 195 · **Commits**: 2624
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 76 | 64 | 8 | 4 | 79 |
-| last60d | 2026-10-23 | 1 | 159 | 79 | 15 | 7 | 144 |
-| 90d | 2026-09-23 | 3 | 257 | 94 | 29 | 9 | 262 |
-| last180d | 2026-06-25 | 3 | 356 | 98 | 54 | 11 | 353 |
-| 360d | 2025-12-27 | 8 | 502 | 99 | 89 | 11 | 503 |
-| last720d | 2025-01-01 | 13 | 672 | 99 | 190 | 15 | 666 |
+| 30d | 2026-11-23 | 1 | 87 | 51 | 11 | 3 | 95 |
+| last60d | 2026-10-24 | 1 | 168 | 66 | 18 | 6 | 160 |
+| 90d | 2026-09-24 | 3 | 267 | 81 | 32 | 8 | 278 |
+| last180d | 2026-06-26 | 3 | 369 | 85 | 57 | 10 | 369 |
+| 360d | 2025-12-28 | 8 | 516 | 86 | 92 | 10 | 519 |
+| last720d | 2025-01-02 | 13 | 686 | 86 | 193 | 14 | 682 |
 
 ## Release assets
 
@@ -77,7 +77,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **167** distros on [repology.org](https://repology.org/project/black). **24** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
+Reported by **166** distros on [repology.org](https://repology.org/project/black). **23** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,7 +87,7 @@ Reported by **167** distros on [repology.org](https://repology.org/project/black
 | Ubuntu 26.04 LTS | `26.3.1` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `24.2.0` | ⚠️ outdated |
 | Arch | `26.12.0` | ✅ latest |
-| Homebrew | `26.12.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Fedora rawhide | `26.5.1` | ⚠️ outdated |
 | Nix unstable | `26.5.1` | ⚠️ outdated |
 | Void | `26.12.0` | ✅ latest |
@@ -103,4 +103,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:50:35Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:03:31Z._
