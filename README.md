@@ -14,11 +14,11 @@ x install black
 
 ## Code insight
 
-Total: **134,815** lines of code across **490** files in the top 5 languages.
+Total: **134,851** lines of code across **491** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 133,813 | 5,533 | 10,082 | 471 |
+| Python | 133,849 | 5,543 | 10,085 | 472 |
 | VimScript | 370 | 8 | 20 | 2 |
 | Toml | 241 | 35 | 36 | 15 |
 | Json | 160 | 0 | 0 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,347 · **Forks**: 3,112 · **Open issues**: 2,862 · **Contributors**: 691
+- **Stars**: 42,350 · **Forks**: 3,116 · **Open issues**: 2,864 · **Contributors**: 691
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2206 · **Open PRs**: 86 · **Closed issues**: 2667 · **Open issues**: 195 · **Commits**: 2624
+- **Releases**: 58 · **Merged PRs**: 2207 · **Open PRs**: 95 · **Closed issues**: 2668 · **Open issues**: 196 · **Commits**: 2625
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 87 | 51 | 11 | 3 | 95 |
-| last60d | 2026-10-24 | 1 | 168 | 66 | 18 | 6 | 160 |
-| 90d | 2026-09-24 | 3 | 267 | 81 | 32 | 8 | 278 |
-| last180d | 2026-06-26 | 3 | 369 | 85 | 57 | 10 | 369 |
-| 360d | 2025-12-28 | 8 | 516 | 86 | 92 | 10 | 519 |
-| last720d | 2025-01-02 | 13 | 686 | 86 | 193 | 14 | 682 |
+| 30d | 2026-11-24 | 1 | 87 | 58 | 12 | 3 | 96 |
+| last60d | 2026-10-25 | 1 | 160 | 75 | 19 | 7 | 161 |
+| 90d | 2026-09-25 | 3 | 266 | 89 | 33 | 9 | 279 |
+| last180d | 2026-06-27 | 3 | 370 | 94 | 58 | 11 | 370 |
+| 360d | 2025-12-29 | 8 | 516 | 95 | 93 | 11 | 520 |
+| last720d | 2025-01-03 | 13 | 687 | 95 | 194 | 15 | 683 |
 
 ## Release assets
 
@@ -77,7 +77,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **166** distros on [repology.org](https://repology.org/project/black). **23** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
+Reported by **167** distros on [repology.org](https://repology.org/project/black). **23** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,7 +87,7 @@ Reported by **166** distros on [repology.org](https://repology.org/project/black
 | Ubuntu 26.04 LTS | `26.3.1` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `24.2.0` | ⚠️ outdated |
 | Arch | `26.12.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `26.12.0` | ✅ latest |
 | Fedora rawhide | `26.5.1` | ⚠️ outdated |
 | Nix unstable | `26.5.1` | ⚠️ outdated |
 | Void | `26.12.0` | ✅ latest |
@@ -103,4 +103,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:03:31Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:59:32Z._
