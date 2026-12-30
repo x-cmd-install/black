@@ -14,12 +14,12 @@ x install black
 
 ## Code insight
 
-Total: **135,322** lines of code across **491** files in the top 5 languages.
+Total: **136,318** lines of code across **497** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 134,320 | 5,668 | 10,188 | 474 |
-| VimScript | 370 | 8 | 20 | 2 |
+| Python | 135,317 | 5,799 | 10,310 | 480 |
+| VimScript | 369 | 8 | 20 | 2 |
 | Toml | 241 | 33 | 36 | 13 |
 | Json | 160 | 0 | 0 | 1 |
 | Yaml | 91 | 5 | 5 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.12.0` (2026-12-06)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-30
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 42,361 · **Forks**: 3,162 · **Open issues**: 2,871 · **Contributors**: 704
+- **Stars**: 42,363 · **Forks**: 3,168 · **Open issues**: 2,870 · **Contributors**: 725
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2236 · **Open PRs**: 136 · **Closed issues**: 2671 · **Open issues**: 200 · **Commits**: 2654
+- **Releases**: 58 · **Merged PRs**: 2271 · **Open PRs**: 112 · **Closed issues**: 2678 · **Open issues**: 192 · **Commits**: 2688
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 99 | 97 | 12 | 8 | 104 |
-| last60d | 2026-10-30 | 1 | 169 | 117 | 21 | 12 | 167 |
-| 90d | 2026-09-30 | 3 | 285 | 129 | 33 | 14 | 286 |
-| last180d | 2026-07-02 | 3 | 393 | 134 | 54 | 16 | 390 |
-| 360d | 2026-01-03 | 8 | 543 | 136 | 95 | 16 | 549 |
-| last720d | 2025-01-08 | 13 | 714 | 136 | 195 | 20 | 710 |
+| 30d | 2026-11-30 | 1 | 132 | 72 | 13 | 6 | 138 |
+| last60d | 2026-10-31 | 1 | 203 | 93 | 23 | 9 | 201 |
+| 90d | 2026-10-01 | 3 | 317 | 105 | 35 | 10 | 320 |
+| last180d | 2026-07-03 | 3 | 428 | 110 | 57 | 12 | 424 |
+| 360d | 2026-01-04 | 8 | 578 | 112 | 98 | 12 | 583 |
+| last720d | 2025-01-09 | 13 | 749 | 112 | 198 | 16 | 744 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:11:05Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:14:59Z._
