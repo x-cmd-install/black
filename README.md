@@ -14,11 +14,11 @@ x install black
 
 ## Code insight
 
-Total: **136,318** lines of code across **497** files in the top 5 languages.
+Total: **136,839** lines of code across **502** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 135,317 | 5,799 | 10,310 | 480 |
+| Python | 135,838 | 5,863 | 10,390 | 485 |
 | VimScript | 369 | 8 | 20 | 2 |
 | Toml | 241 | 33 | 36 | 13 |
 | Json | 160 | 0 | 0 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 42,363 · **Forks**: 3,168 · **Open issues**: 2,870 · **Contributors**: 725
+- **Stars**: 42,373 · **Forks**: 3,177 · **Open issues**: 2,870 · **Contributors**: 732
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2271 · **Open PRs**: 112 · **Closed issues**: 2678 · **Open issues**: 192 · **Commits**: 2688
+- **Releases**: 58 · **Merged PRs**: 2284 · **Open PRs**: 115 · **Closed issues**: 2679 · **Open issues**: 191 · **Commits**: 2701
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 132 | 72 | 13 | 6 | 138 |
-| last60d | 2026-10-31 | 1 | 203 | 93 | 23 | 9 | 201 |
-| 90d | 2026-10-01 | 3 | 317 | 105 | 35 | 10 | 320 |
-| last180d | 2026-07-03 | 3 | 428 | 110 | 57 | 12 | 424 |
-| 360d | 2026-01-04 | 8 | 578 | 112 | 98 | 12 | 583 |
-| last720d | 2025-01-09 | 13 | 749 | 112 | 198 | 16 | 744 |
+| 30d | 2026-12-01 | 1 | 143 | 76 | 13 | 6 | 151 |
+| last60d | 2026-11-01 | 1 | 213 | 95 | 23 | 9 | 214 |
+| 90d | 2026-10-02 | 3 | 328 | 108 | 33 | 10 | 333 |
+| last180d | 2026-07-04 | 3 | 440 | 113 | 57 | 12 | 437 |
+| 360d | 2026-01-05 | 8 | 590 | 115 | 98 | 12 | 596 |
+| last720d | 2025-01-10 | 13 | 762 | 115 | 197 | 16 | 757 |
 
 ## Release assets
 
@@ -75,6 +75,25 @@ Lowest-scoring checks:
 | [black_windows-arm.exe](https://github.com/psf/black/releases/download/26.12.0/black_windows-arm.exe) | 11.6 MiB | `native/win/x64` |
 | [black_windows.exe](https://github.com/psf/black/releases/download/26.12.0/black_windows.exe) | 11.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **167** distros on [repology.org](https://repology.org/project/black). **23** are ✅ on the latest upstream release, **135** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `26.10.1` | ⚠️ outdated |
+| Debian 14 | `26.10.1` | ⚠️ outdated |
+| Debian 13 | `25.1.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `26.3.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `24.2.0` | ⚠️ outdated |
+| Arch | `26.12.0` | ✅ latest |
+| Homebrew | `26.12.0` | ✅ latest |
+| Fedora rawhide | `26.5.1` | ⚠️ outdated |
+| Nix unstable | `26.10.1` | ⚠️ outdated |
+| Void | `26.12.0` | ✅ latest |
+| Alpine edge | `26.10.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `26.10.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `black` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +103,4 @@ Install metadata for black lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:14:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:15:36Z._
